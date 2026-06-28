@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+.next/
+.open-next/
+.turbo/
+out/
+
+# cloudflare / wrangler
+.wrangler/
+.dev.vars
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# logs / os
+*.log
+.DS_Store
+Thumbs.db
+
+# test / coverage
+coverage/
+
+# local catalog dumps (Scryfall bulk JSON is large; never commit)
+packages/catalog/data/
+*.bulk.json
+all-cards-*.json
+oracle-cards-*.json
+unique-artwork-*.json
+default-cards-*.json

@@ -1,0 +1,13 @@
+name = "mtg-party"
+main = "src/index.ts"
+compatibility_date = "2025-09-23"
+
+# One Durable Object per room code. SQLite-backed storage survives hibernation/eviction so a long
+# game does not evaporate (architecture.md §2, §16).
+[[durable_objects.bindings]]
+name = "GameRoom"
+class_name = "GameRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameRoom"]

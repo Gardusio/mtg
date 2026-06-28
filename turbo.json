@@ -1,0 +1,11 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "//": "Optional per architecture.md §2. The root package.json scripts use `pnpm -r` directly and do NOT require turbo to be installed. Add `turbo` to devDependencies and switch the root scripts to `turbo run <task>` if you want remote/parallel task caching.",
+  "tasks": {
+    "build": { "dependsOn": ["^build"], "outputs": ["dist/**", ".next/**", ".open-next/**"] },
+    "typecheck": { "dependsOn": ["^build"] },
+    "test": { "dependsOn": ["^build"] },
+    "lint": {},
+    "dev": { "cache": false, "persistent": true }
+  }
+}
